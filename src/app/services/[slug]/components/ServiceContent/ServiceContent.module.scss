@@ -1,0 +1,33 @@
+.container {
+  max-width: 1200px;
+  width: 90%;
+  height: 100%;
+  margin: 50px auto;
+  line-height: 30px;
+  color: #1E324B;
+  font-weight: 200;
+
+  .content {
+    margin-bottom: 30px;
+    font-size: 20px;
+    opacity: 0;
+    animation: fadeInUp 0.5s ease forwards;
+
+    @for $i from 1 through 10 {
+      &:nth-child(#{$i}) {
+        animation-delay: #{0.2s * $i};
+      }
+    }
+  }
+}
+
+@keyframes fadeInUp {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}

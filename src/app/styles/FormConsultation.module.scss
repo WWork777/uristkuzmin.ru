@@ -1,0 +1,92 @@
+.form {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+  max-width: 1200px;
+  margin: auto;
+
+  @media screen and (max-width: 800px) {
+    gap: 0;
+  }
+}
+
+.row {
+  display: flex;
+  justify-content: space-between;
+  gap: 200px;
+  margin-bottom: 30px;
+
+  @media screen and (max-width: 800px) {
+    display: block;
+    margin-bottom: 0;
+  }
+}
+
+.input, .inputMobile, .textarea {
+  font-family: 'unbounded';
+  flex: 1;
+  padding: 8px 0;
+  border: none;
+  border-bottom: 1px solid #08734F;
+  outline: none;
+  font-size: 16px;
+}
+
+.input::placeholder,
+.inputMobile::placeholder,
+.textarea::placeholder {
+  font-weight: 300; /* Или 700 */
+  color: #08734F;
+}
+
+.inputMobile {
+  display: none;
+}
+
+.textarea {
+  resize: vertical;
+  height: 80px;
+}
+
+.button {
+  font-family: 'unbounded';
+  padding: 20px;
+  width: 300px;
+  margin: 20px auto 0;
+  border-radius: 5px;
+  background-color: #08734F;
+  color: white;
+  font-weight: 300;
+  border: 1px solid #08734F;
+  cursor: pointer;
+  font-size: 14px;
+}
+
+.button:hover {
+  color: #08734F;
+  border: 1px solid #08734F;
+  background-color: #fff;
+}
+
+@media screen and (max-width: 800px) {
+  .inputMobile {
+    display: block;
+  }
+}
+
+.error {
+  color: red;
+  font-size: 10px;
+  font-weight: 200;
+  margin-top: 5px;
+  display: block;
+}
+.inputWrapper {
+  display: flex;
+  width: 100%;
+  flex-direction: column;
+
+  @media screen and (max-width: 800px) {
+    margin-bottom: 20px;
+  }
+}

@@ -1,0 +1,183 @@
+.footer {
+  padding-top: 50px;
+  background-color: #f0f0f0;
+}
+
+.info {
+  display: flex;
+  max-width: 1200px;
+  width: 90%;
+  margin: 0 auto;
+  justify-content: space-between;
+}
+
+.logo {
+  display: flex;
+  align-items: center;
+  height: 100px;
+  margin-bottom: 60px;
+
+  @media screen and (max-width: 1130px) {
+    height: 75px;
+  }
+
+  @media screen and (max-width: 650px) {
+    height: 50px;
+    margin: 0;
+  }
+
+  &_name {
+    font-size: 20px;
+    font-weight: 300;
+    color: #000;
+    margin-bottom: 5px;
+
+    @media screen and (max-width: 1130px) {
+      font-size: 16px;
+    }
+
+    @media screen and (max-width: 650px) {
+     display: none;
+    }
+  }
+
+  &_description {
+    font-size: 10px;
+    font-weight: 200;
+    color: #08734F;
+
+    @media screen and (max-width: 1130px) {
+      font-size: 8px;
+    }
+
+    @media screen and (max-width: 650px) {
+      display: none;
+     }
+  }
+
+  p {
+    margin-left: 25px;
+  }
+}
+
+.left {
+  width: 40%;
+  height: 300px;
+  border-right: #08734F 1px solid;
+
+  @media screen and (max-width: 650px) {
+    display: none;
+  }
+
+  &_mobile {
+    display: none;
+    width: 90%;
+    margin: 0 auto;
+
+    span {
+      font-size: 8px;
+      font-weight: 200;
+    }
+
+    @media screen and (max-width: 650px) {
+      display: flex;
+      justify-content: space-between;
+      // height: 50px;
+      align-items: center;
+    }
+  }
+
+  span {
+    font-size: 14px;
+    font-weight: 200;
+
+    @media screen and (max-width: 1130px) {
+      font-size: 9px;
+    }
+  }
+}
+
+.right {
+  display: flex;
+  justify-content: space-between;
+  color: #1E324B;
+  width: 55%;
+  height: 300px;
+  border-bottom: #08734F 1px solid;
+
+  @media screen and (max-width: 650px) {
+    width: 100%;
+   }
+
+  .nav {
+    font-weight: 300;
+    display: grid;
+    height: 290px;
+
+    a {
+      position: relative;
+      padding-left: 15px;
+      margin-bottom: 15px;
+      align-items: center;
+
+      @media screen and (max-width: 1130px) {
+        font-size: 13px;
+        margin-bottom: 20px;
+      }
+
+      &::before {
+        content: "";
+        position: absolute;
+        left: 0;
+        top: 0;
+        height: 65%; /* Линия по высоте блока */
+        width: 7px; /* Толщина линии */
+        background-color: #08734F; /* Цвет линии */
+      }
+    }
+  }
+
+  .contact {
+    margin-bottom: 15px;
+  }
+
+  .title_contact {
+    font-weight: 300;
+    margin-bottom: 20px;
+
+    @media screen and (max-width: 1130px) {
+      font-size: 15px;
+    }
+
+  }
+
+  .text {
+    font-weight: 200;
+    margin-bottom: 20px;
+
+    @media screen and (max-width: 1130px) {
+      font-size: 13px;
+    }
+  }
+}
+
+.buttons {
+  display: flex;
+  margin-top: 15px;
+  align-items: center;
+}
+
+.button {
+  font-size: 13px !important;
+  font-weight: 300 !important;
+  margin-right: 10px;
+  gap: 0 !important;
+  width: 40px;
+  border: 1px solid #08734F !important;
+  color: #08734F !important;
+
+  &:hover {
+    background: #08734F !important;
+    color: #fff !important;
+  }
+}

@@ -1,0 +1,79 @@
+.container {
+  @media screen and (max-width: 768px) {
+    position: relative !important;
+    top: 70% !important;
+    left: 20px !important;
+    box-shadow: none !important;
+    width: 90% !important;
+  }
+}
+
+.title {
+  font-size: 22px;
+  font-weight: 400;
+}
+
+.text {
+  font-weight: 200;
+}
+
+.contacts {
+  color: #1E324B;
+  line-height: 35px;
+}
+
+.buttons {
+  display: flex;
+  margin-top: 10px;
+  width: 100%;
+  justify-content: space-between;
+
+  // @media screen and (max-width: 470px) {
+  //   display: block;
+  // }
+}
+
+.button_link {
+  display: flex;
+  width: 49%;
+
+  // @media screen and (max-width: 470px) {
+  //   width: 100%;
+  // }
+}
+
+.button {
+  font-size: 13px !important;
+  font-weight: 300 !important;
+  width: 100%;
+  border-radius: 5px;
+  border: 1px solid #08734F !important;
+  color: #08734F !important;
+
+  @media screen and (max-width: 768px) {
+
+  }
+
+  @media screen and (max-width: 470px) {
+    margin-top: 10px;
+    width: 100%;
+  }
+
+  &:hover {
+    background: #08734F !important;
+    color: #fff !important;
+  }
+}
+
+.buttonRoute {
+  font-size: 13px !important;
+  font-weight: 300 !important;
+  width: 100%;
+  border: 1px solid #08734F !important;
+  color: #08734F !important;
+
+  &:hover {
+    background: #08734F !important;
+    color: #fff !important;
+  }
+}

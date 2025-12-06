@@ -1,0 +1,38 @@
+.main {
+  height: 100%;
+  width: 100%;
+  background-color: #f8f8f8;
+  
+  @media screen and (max-width: 768px) {
+    margin-bottom: 500px;
+  }
+}
+
+.container {
+  max-width: 1200px;
+  padding-top: 1px;
+  width: 100%;
+  margin: 0 auto;
+}
+
+.title {
+  color: #1E324B;
+  position: relative;
+  text-decoration: none;
+  text-align: center;
+  padding-bottom: 10px;
+  margin: 50px 0;
+  font-size: 25px;
+  font-weight: 300;
+
+  &::after {
+      content: "";
+      position: absolute;
+      left: 50%;
+      bottom: 0;
+      width: 90px;
+      height: 5px;
+      background-color: #08734F;
+      transform: translateX(-50%);
+  }
+}

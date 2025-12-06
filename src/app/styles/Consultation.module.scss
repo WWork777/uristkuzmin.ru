@@ -1,0 +1,56 @@
+.consultation {
+  height: 100%;
+  margin-bottom: 50px;
+  background: #fff;
+}
+
+.container {
+    max-width: 1200px;
+    width: 90%;
+    margin: 0 auto;
+}
+
+.title {
+  color: #1E324B;
+  position: relative;
+  text-decoration: none;
+  text-align: center;
+  padding-bottom: 10px;
+  margin: 50px 0;
+  font-size: 25px;
+  font-weight: 300;
+
+  &::after {
+      content: "";
+      position: absolute;
+      left: 50%;
+      bottom: 0;
+      width: 90px;
+      height: 5px;
+      background-color: #08734F;
+      transform: translateX(-50%);
+  }
+}
+
+  .subtitle {
+    color: #1E324B;
+    text-align: center;
+    font-weight: 300;
+    margin-bottom: 50px;
+    font-size: 18px;
+  }
+
+  .text {
+    margin: 40px auto 0;
+    text-align: center;
+    width: 100%;
+    line-height: 30px;
+    font-weight: 200;
+    font-size: 13px;
+  }
+
+  @media screen and (max-width: 800px) {
+    .text {
+      font-size: 10px;
+    }
+  }

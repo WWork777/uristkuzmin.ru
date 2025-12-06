@@ -1,0 +1,158 @@
+.about {
+    display: block;
+    height: 100%;
+    border-radius: 5px;
+    justify-content: space-between;
+    margin-bottom: 75px;
+
+    &_wrapper {
+        display: flex;
+        justify-content: space-between;
+        height: 100%;
+
+        @media screen and (max-width: 815px) {
+            display: block;
+        }
+    }
+
+    &_content, &_image {
+        height: 600px;
+        width: 48%;
+    }
+
+    &_content {
+        opacity: 0;
+        transform: translateX(-50px); // Начальное смещение влево
+        transition: opacity 0.8s ease, transform 0.8s ease;
+        padding: 30px;
+        box-shadow: inset 0 0 5px #d8d8d8;
+        background: #EEEEEE;
+        border-radius: 5px;
+
+        @media screen and (max-width: 815px) {
+            width: 100%;
+            height: 100%;
+            padding-bottom: 50px;
+        }
+    }
+
+    &_image {
+        opacity: 0;
+        transform: translateX(50px); // Начальное смещение вправо
+        transition: opacity 0.8s ease, transform 0.8s ease;
+        background-image: url('/heroServicesContent.webp');
+        background-position: center;
+        background-size: cover;
+        border-radius: 5px;
+
+        @media screen and (max-width: 815px) {
+            display: none;
+        }
+
+        &_mobile {
+            display: none;
+            height: 600px;
+            width: 100%;
+            background-image: url('/heroServicesContent.webp');
+            background-position: center;
+            background-size: cover;
+            border-radius: 5px;
+
+            @media screen and (max-width: 815px) {
+                display: block;
+            }
+        }
+      }
+}
+
+.visibleLeft {
+    opacity: 1;
+    transform: translateX(0); // Конечное положение (без смещения)
+  }
+  
+  .visibleRight {
+    opacity: 1;
+    transform: translateX(0); // Конечное положение (без смещения)
+  }
+
+.container {
+    width: 90%;
+    max-width: 1200px;
+    height: 100%;
+    margin: 0 auto;
+
+    @media screen and (max-width: 949px) {
+      width: 100%;
+    }
+}
+
+.title {
+    color: #1E324B;
+    position: relative;
+    text-decoration: none;
+    text-align: center;
+    padding-bottom: 10px;
+    margin: 50px 0;
+    font-size: 25px;
+    font-weight: 300;
+
+    &::after {
+        content: "";
+        position: absolute;
+        left: 50%;
+        bottom: 0;
+        width: 90px;
+        height: 5px;
+        background-color: #08734F;
+        transform: translateX(-50%);
+    }
+}
+
+.name {
+    color: #1E324B;
+    font-size: 25px;
+    font-weight: 400;
+    margin-bottom: 10px;
+}
+
+.position {
+    color: #08734F;
+    font-size: 20px;
+    font-weight: 300;
+    margin-bottom: 30px;
+}
+
+.description {
+    color: #1E324B;
+    line-height: 25px;
+    font-size: 18px;
+    font-weight: 200;
+    margin-bottom: 20px;
+
+}
+
+.experience {
+    display: flex;
+    width: 100%;
+    align-items: center;
+
+    &_line {
+        color: #08734F;
+        font-size: 40px;
+    }
+
+    &_item {
+        color: #1E324B;
+        position: relative;
+        width: 100%;
+        font-weight: 300;
+        line-height: 25px;
+        font-size: 18px;
+        padding-left: 15px;
+        margin-top: 15px;
+    }
+}
+
+.experience_item:last-child {
+  margin-bottom: 15px;
+}

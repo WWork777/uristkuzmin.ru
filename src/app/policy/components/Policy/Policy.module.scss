@@ -1,0 +1,19 @@
+.container {
+    max-width: 1200px;
+    width: 90%;
+    height: 100%;
+    margin: 50px auto;
+    line-height: 30px;
+    color: #1E324B;
+    font-weight: 200;
+
+    .title {
+        text-align: center;
+        padding-bottom: 40px;
+        font-weight: 300;
+    }
+  
+    .content {
+        font-size: 18px;
+    }
+  }
